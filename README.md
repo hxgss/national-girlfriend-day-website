@@ -7,6 +7,13 @@ reasons I love you.
 The original page is preserved in `gfday.html`. `index.html` opens it
 automatically, so the site is available at the project root.
 
+## Project structure
+
+- `gfday.html` — the page markup
+- `css/styles.css` — the page styles
+- `js/main.js` — page navigation, gift/reason cards, day counter and music player
+- `server.mjs` — a small Node.js static file server with no dependencies
+
 ## Run locally
 
 ```powershell
